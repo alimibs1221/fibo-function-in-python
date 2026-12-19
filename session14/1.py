@@ -1,0 +1,5 @@
+file=open("session14/file1.txt","r")
+print(file)
+print(file.read())
+print("Salam\nAli")
+file.close()
