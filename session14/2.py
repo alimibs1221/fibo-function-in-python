@@ -1,5 +1,0 @@
-file=open("session14/file4.txt","w")
-file.write("Ali")
-file.write("Abbasi \n")
-file.write("Ali Hassan \n")
-file.close()

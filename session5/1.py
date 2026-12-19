@@ -1,9 +1,0 @@
-x={2,3,5,7,8,1,2,3}
-print(x)
-print(type(x))
-x.add(11)
-print(x)
-x.discard(8)
-print(x)
-x.remove(2)
-print(x)

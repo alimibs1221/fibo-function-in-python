@@ -1,1 +1,0 @@
-print("hello","world","sib","moz",sep="-")
